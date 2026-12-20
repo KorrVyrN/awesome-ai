@@ -44,7 +44,7 @@
 | [Разработка и поиск по документам](#dev) | Интерфейсы, API и векторный поиск · 7 |
 | [Сборки моделей на Hugging Face](#models) | Сторонние сборки Qwen в формате GGUF · 2 |
 
-Нажми **«Установка и проверка»** под карточкой, чтобы раскрыть инструкции. Ссылка в названии ведёт к оригинальному проекту.
+Сначала открой **русскую инструкцию** или **«Установка и проверка»** под карточкой. **«Исходники»** или англоязычный GitHub нужны, чтобы изучать сам проект; для обычного запуска ищи ссылку **«Скачать»** или отдельные шаги в карточке.
 
 <a id="checks"></a>
 ### Как читать отметки
@@ -245,26 +245,27 @@ Windows 10 22H2+ или другая поддерживаемая ОС. Треб
 </details>
 
 <a id="p8"></a>
-### <img src="https://github.com/QwenLM.png?size=64" width="23" height="23" alt=""> [Qwen 3](https://github.com/QwenLM/Qwen3)
 
-Подобрать компактную модель для первого локального чата.
+### <img src="https://github.com/QwenLM.png?size=64" width="23" height="23" alt=""> [Qwen 3](guides/qwen3-windows.md)
 
-★★★　[Модели](https://ollama.com/library/qwen3) · [![Изменения](https://img.shields.io/github/last-commit/QwenLM/Qwen3?label=%D0%BA%D0%BE%D0%B4&color=0F766E&style=flat-square)](https://github.com/QwenLM/Qwen3/commits) · [Релизы](https://github.com/QwenLM/Qwen3/releases)
+Модель, которая отвечает на вопросы на твоём компьютере. **Qwen3** пишет ответ, а **Ollama** её запускает.
+
+★★★　**[🚀 Первый запуск по-русски](guides/qwen3-windows.md)** · [Скачать Ollama для Windows](https://ollama.com/download/windows) · [Модели](https://ollama.com/library/qwen3) · [Исходники на GitHub](https://github.com/QwenLM/Qwen3) · [Релизы](https://github.com/QwenLM/Qwen3/releases)
 
 <details>
 <summary>Установка и проверка · ⬜ Ещё не запускали</summary>
 
 **Что понадобится**  
-Для простого запуска нужен Ollama. Начни с 1.7B, если объём доступной памяти неизвестен.
+Ollama, интернет для первой загрузки и свободное место. На странице Qwen3 на GitHub ничего скачивать не нужно.
 
 **Стоимость**  
 Локально без платы за запросы.
 
 **Как запустить**  
-После установки Ollama запусти `ollama run qwen3:1.7b`. Для сравнения при достаточной памяти попробуй `ollama run qwen3:8b`.
+На Windows установи Ollama, открой PowerShell и выполни `ollama run qwen3:1.7b`. Это команда для PowerShell, не для поля сообщения в ChatGPT.
 
 **Как проверить**  
-Дай обеим моделям одинаковую задачу и сравни точность и время ответа.
+Когда появится поле ввода в PowerShell, задай вопрос по-русски. Появился ответ — первый тест прошёл.
 
 </details>
 
