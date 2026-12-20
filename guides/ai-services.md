@@ -4,7 +4,24 @@
 
 **Не начинай с выбора подписки.** Выбери задачу, открой один сервис и попробуй на своём примере. Платный план имеет смысл, если ты упираешься в лимит, нужен конкретный режим или права на коммерческое использование.
 
-**Выбери задачу:** [Текст и чат](#chat) · [Поиск и документы](#research) · [Картинки и дизайн](#images) · [Видео и монтаж](#video) · [Аватары](#avatars) · [Голос и музыка](#audio) · [Программирование](#coding) · [Модели на ПК](#local) · [Автоматизация](#automation) · [Данные и API](#data).
+## Выбери задачу
+
+<table>
+<tr><td width="50%" valign="middle"><a href="#chat"><img src="../assets/ai-task-chat.svg" width="360" alt="Чат и текст: Объяснить, написать"></a></td><td width="50%" valign="middle"><a href="#research"><img src="../assets/ai-task-research.svg" width="360" alt="Поиск и PDF: Найти, разобрать"></a></td></tr>
+<tr><td width="50%" valign="middle"><a href="#images"><img src="../assets/ai-task-images.svg" width="360" alt="Картинки: Обложка, дизайн"></a></td><td width="50%" valign="middle"><a href="#video"><img src="../assets/ai-task-video.svg" width="360" alt="Видео: Клип, монтаж"></a></td></tr>
+<tr><td width="50%" valign="middle"><a href="#avatars"><img src="../assets/ai-task-avatars.svg" width="360" alt="Аватары: Говорящий ведущий"></a></td><td width="50%" valign="middle"><a href="#audio"><img src="../assets/ai-task-audio.svg" width="360" alt="Голос и музыка: Озвучка, песни"></a></td></tr>
+<tr><td width="50%" valign="middle"><a href="#coding"><img src="../assets/ai-task-coding.svg" width="360" alt="Код: Написать, исправить"></a></td><td width="50%" valign="middle"><a href="#local"><img src="../assets/ai-task-local.svg" width="360" alt="Модели на ПК: Работать офлайн"></a></td></tr>
+<tr><td width="50%" valign="middle"><a href="#automation"><img src="../assets/ai-task-automation.svg" width="360" alt="Автоматизация: Связать сервисы"></a></td><td width="50%" valign="middle"><a href="#data"><img src="../assets/ai-task-data.svg" width="360" alt="Данные и API: Собрать, обработать"></a></td></tr>
+</table>
+
+<details>
+<summary>Открыть текстовый список разделов</summary>
+
+[Текст и чат](#chat) · [Поиск и документы](#research) · [Картинки и дизайн](#images) · [Видео и монтаж](#video) · [Аватары](#avatars) · [Голос и музыка](#audio) · [Программирование](#coding) · [Модели на ПК](#local) · [Автоматизация](#automation) · [Данные и API](#data).
+
+</details>
+
+### Как читать цены
 
 🆓 **Без подписки**, возможны лимиты · 💳 **Платный план** · 🖥️ **Локально**, без оплаты за запрос провайдеру · ⚪ **Точная цена зависит от аккаунта или не подтверждена**.
 
