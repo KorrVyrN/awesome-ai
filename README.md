@@ -21,7 +21,7 @@
 ## Что хочешь сделать?
 
 **💬 Запустить ИИ на своём ПК**  
-Установи [Ollama](#p6) и попробуй компактную [Qwen 3](#p8). **Ollama запускает модель, а Qwen отвечает на вопросы.** Для первой пробы не нужно скачивать большую модель.
+Открой [выбор моделей для Ollama](guides/ollama-models.md): текст, картинки или код. Ollama запускает разные модели; Qwen — один из вариантов, а не обязательный выбор.
 
 **🎬 Собрать первый ролик**  
 [VoiceStudio](#p1) делает озвучку. [Whisper](#p2) превращает речь в субтитры, а [FFmpeg](#p5) режет и собирает видео. Для начала открой [маршрут видеомонтажа](guides/video-production.md): титры, анимация, паузы и экспорт в MP4.
@@ -199,7 +199,7 @@ Windows, macOS или Linux. Базовые операции работают н
 <a id="p6"></a>
 ### <img src="https://github.com/ollama.png?size=64" width="23" height="23" alt=""> [Ollama](https://github.com/ollama/ollama)
 
-Запустить локальный чат и подключить модель к другим приложениям.
+Запустить локальный чат и подключить модель к другим приложениям. **[Выбрать модель по задаче и памяти →](guides/ollama-models.md)**
 
 ★★★　[Скачать](https://ollama.com/download) · [![Изменения](https://img.shields.io/github/last-commit/ollama/ollama?label=%D0%BA%D0%BE%D0%B4&color=0F766E&style=flat-square)](https://github.com/ollama/ollama/commits) · [Релизы](https://github.com/ollama/ollama/releases)
 
