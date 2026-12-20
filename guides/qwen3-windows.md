@@ -1,6 +1,6 @@
 # Qwen3 на Windows: первый запуск по-русски
 
-[← Карточка Qwen3](../README.md#p8) · [Другие модели в Ollama](ollama-models.md) · [Что значит «Qwen без цензуры»](ollama-models.md#qwen-community) · [Гид для новичка](beginner.md)
+[← Карточка Qwen3](tool-catalog.md#p8) · [Другие модели в Ollama](ollama-models.md) · [Что значит «Qwen без цензуры»](ollama-models.md#qwen-community) · [Гид для новичка](beginner.md)
 
 **Если ты открыл англоязычный GitHub Qwen3: закрой эту вкладку.** Она нужна, чтобы смотреть исходники и документацию, а не для первого запуска. Не нажимай `Code → Download ZIP`.
 
