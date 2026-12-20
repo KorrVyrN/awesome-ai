@@ -11,6 +11,8 @@
 
 [Быстрый старт](#start) · [Все разделы](#index) · [Проверки](#checks) · [Обновления](#updates)
 
+[🎬 Видеомонтаж и генерация роликов](guides/video-production.md) · [📋 Prompt Library: 99 шпаргалок](guides/prompt-library.md)
+
 </div>
 
 <a id="start"></a>
@@ -25,6 +27,8 @@
 
 <a id="index"></a>
 ## Все разделы
+
+**Практические дополнения:** [Видеомонтаж и Google Flow](guides/video-production.md) · [Шпаргалки для ChatGPT](guides/prompt-library.md) · [Идеи проектов и интеграций](guides/project-ideas.md).
 
 **01**　[Голос, видео и анимация](#audio) · 5  
 Озвучка, субтитры, дубляж и монтаж
