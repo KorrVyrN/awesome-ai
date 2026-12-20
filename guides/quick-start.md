@@ -1,6 +1,6 @@
 # Первый результат за 5 минут
 
-[← Главная Awesome AI](../README.md) · [Подробный гид с нуля](beginner.md) · [Все 99 шпаргалок](prompt-library.md)
+[← Главная Awesome AI](../README.md) · [Подробный гид с нуля](beginner.md) · [Промпт → результат](prompt-examples.md) · [Все 99 шпаргалок](prompt-library.md)
 
 ## Куда вставлять текст
 
