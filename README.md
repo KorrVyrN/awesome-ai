@@ -250,7 +250,7 @@ Windows 10 22H2+ или другая поддерживаемая ОС. Треб
 
 Модель, которая отвечает на вопросы на твоём компьютере. **Qwen3** пишет ответ, а **Ollama** её запускает.
 
-★★★　**[🚀 Первый запуск по-русски](guides/qwen3-windows.md)** · [Скачать Ollama для Windows](https://ollama.com/download/windows) · [Модели](https://ollama.com/library/qwen3) · [Исходники на GitHub](https://github.com/QwenLM/Qwen3) · [Релизы](https://github.com/QwenLM/Qwen3/releases)
+★★★　**[🚀 Первый запуск по-русски](guides/qwen3-windows.md)** · **[Выбрать размер модели](guides/qwen3-windows.md#choose-model)** · [Скачать Ollama для Windows](https://ollama.com/download/windows) · [Модели](https://ollama.com/library/qwen3) · [Исходники на GitHub](https://github.com/QwenLM/Qwen3) · [Релизы](https://github.com/QwenLM/Qwen3/releases)
 
 <details>
 <summary>Установка и проверка · ⬜ Ещё не запускали</summary>
