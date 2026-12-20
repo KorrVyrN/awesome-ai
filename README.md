@@ -28,7 +28,7 @@
 ### Быстрые ссылки внутри разделов
 
 - **Промпты:** [99 шаблонов](guides/prompt-library.md) · [3 примера с ответами](guides/prompt-examples.md) · [5 рабочих шаблонов](guides/work-prompts.md).
-- **Модели:** [рейтинг для старта](guides/ollama-models.md#model-ranking) · [Qwen3: запуск на Windows](guides/qwen3-windows.md) · [286 карточек библиотеки Ollama](guides/ollama-library.md).
+- **Модели:** [рейтинг для старта](guides/ollama-models.md#model-ranking) · [Qwen3: запуск на Windows](guides/qwen3-windows.md) · [286 карточек библиотеки Ollama](guides/ollama-library.md) · [Альтернативы Ollama: что бесплатно, а что платно](guides/ollama-alternatives.md).
 - **Видео:** [первый ролик на 30 секунд](guides/video-production.md) · [VoiceStudio для озвучки](guides/tool-catalog.md#p1).
 - **Проекты:** [идеи и первые тесты](guides/project-ideas.md) · [поиск по документам](guides/beginner.md#first-doc).
 
