@@ -10,7 +10,7 @@
 
 **[🌱 Я новичок: пошаговый гид с нуля →](guides/beginner.md)**
 
-**[Начать с практикума на 5 минут →](guides/quick-start.md)** · **[Промпт → результат](guides/prompt-examples.md)**
+**[Начать с практикума на 5 минут →](guides/quick-start.md)** · **[Промпт → результат](guides/prompt-examples.md)** · [Пять рабочих шаблонов](guides/work-prompts.md)
 
 [Перейти ко всему каталогу ↓](#index) · [Как читать оценки и статусы](#checks)
 
