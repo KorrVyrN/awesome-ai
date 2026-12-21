@@ -14,5 +14,6 @@
 - Добавили проверку ссылок для PR, затрагивающих Markdown, SVG или сам workflow. Зафиксировали [три реальных теста](guides/freshness.md#tested): Python, Bash и FFmpeg.
 
 - Указали CC BY 4.0 для [оригинальных SVG](assets/LICENSE.md). В отчёте проверки ссылок ответы 403/429 отделены от битых ссылок.
+- Расширили проверку ссылок на файлы `assets` и `.github`, а при изменениях в `main` запускаем её после каждого push.
 
 [Цены и лимиты](guides/pricing.md) · [Даты проверки](guides/freshness.md)
