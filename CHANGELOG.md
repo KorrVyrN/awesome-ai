@@ -11,4 +11,6 @@
 
 - Добавили [лицензии](LICENSE): CC BY 4.0 для оригинальных текстов и MIT для оригинального кода.
 
+- Добавили проверку ссылок для PR, затрагивающих Markdown, SVG или сам workflow. Зафиксировали [три реальных теста](guides/freshness.md#tested): Python, Bash и FFmpeg.
+
 [Цены и лимиты](guides/pricing.md) · [Даты проверки](guides/freshness.md)
