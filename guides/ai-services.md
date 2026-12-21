@@ -1,5 +1,7 @@
 # Какой ИИ выбрать
 
+[Цены и лимиты: 10 инструментов](pricing.md) · [Даты проверки и статусы](freshness.md) · [Что делать, если не работает](troubleshooting.md)
+
 [← На главную](../README.md) · [Первый запрос за 5 минут](quick-start.md) · [Первая проба по каждому сервису](first-steps.md) · [Все 25 карточек инструментов](tool-catalog.md)
 
 **Не начинай с выбора подписки.** Выбери задачу, открой один сервис и попробуй на своём примере. Платный план имеет смысл, если ты упираешься в лимит, нужен конкретный режим или права на коммерческое использование.
@@ -48,7 +50,7 @@
 | --- | --- | --- |
 | **[ChatGPT](https://chatgpt.com/)** [🔴](first-steps.md#ru) | Письма, объяснения, черновики, работа с файлами и изображениями | 🆓 Free — базовый доступ с лимитами. 💳 Go — **$8** в США, больше доступного использования; Plus — **$20**, расширенный доступ к инструментам; Pro 100 / 200 / 500 — **$100 / $200 / $500**, разные недельные лимиты и режимы скорости. [Go](https://openai.com/index/introducing-chatgpt-go/) · [Plus](https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus) · [Pro](https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers). |
 | **[Claude](https://claude.ai/)** [🔴](first-steps.md#ru) | Редактура, разбор длинных текстов, код | 🆓 Free — ограниченное использование. 💳 Pro **$20** — выше лимиты; Max **$100** — ещё выше и есть отдельные API-кредиты по условиям плана; Ultra **$200** — больше недельного использования и API-кредитов. [Тарифы Claude](https://claude.com/pricing). |
-| **[Gemini](https://gemini.google.com/)** [🔴](first-steps.md#ru) | Чат, мультимодальные запросы и работа с инструментами Google | 🆓 Базовый доступ. 💳 Google AI Plus **$7,99** — больше возможностей и кредиты Flow; Pro **$19,99** — более высокие лимиты; Ultra **$100 / $200** — два уровня повышенных лимитов по объявлению Google для США, сверяй доступный вариант при входе. [Тарифы](https://gemini.google/us/subscriptions/) · [уровни Ultra](https://blog.google/products-and-platforms/products/google-one/google-ai-subscriptions/). |
+| **[Gemini](https://gemini.google.com/)** [🔴](first-steps.md#ru) | Чат, мультимодальные запросы и работа с инструментами Google | 🆓 Базовый доступ. 💳 Google AI Plus **$4,99/мес. в США** на дату сверки — больше возможностей и кредиты Flow; Pro **$19,99** — более высокие лимиты; Ultra **$99,99 / $199,99** — два уровня повышенных лимитов по объявлению Google для США, сверяй доступный вариант при входе. [Тарифы](https://gemini.google/us/subscriptions/). |
 | **[DeepSeek](https://chat.deepseek.com/)** [⚪](first-steps.md#ru) | Объяснения, логические задачи, черновики кода | 🆓 Официальный чат; [API считается отдельно](https://api-docs.deepseek.com/quick_start/pricing/), по модели и использованным токенам. [Условия чата](https://www.deepseek.com/en/download/). |
 | **[Qwen Chat](https://chat.qwen.ai/)** [⚪](first-steps.md#ru) | Текст, код и работа с изображениями в поддерживаемых режимах | 🆓 [Официальный веб-чат](https://qwen.ai/qwenchat). Локальные модели и API — отдельные способы запуска. |
 | **[ГигаЧат](https://giga.chat/)** [🟢](first-steps.md#ru) | Русскоязычный помощник для текстов, идей и объяснений | 🆓 [Основные функции](https://giga.chat/help/articles/how-to-start-work-with-gigachat) без подписки. У подключения к своим приложениям отдельные условия. |
