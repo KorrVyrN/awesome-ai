@@ -9,4 +9,6 @@
 - Добавили памятку по типовым сбоям, правила вклада и шаблоны сообщений о ссылке и цене.
 - Добавили [еженедельную проверку Markdown-ссылок](https://github.com/KorrVyrN/awesome-ai/actions/workflows/markdown-links.yml).
 
+- Добавили [лицензии](LICENSE): CC BY 4.0 для оригинальных текстов и MIT для оригинального кода.
+
 [Цены и лимиты](guides/pricing.md) · [Даты проверки](guides/freshness.md)
