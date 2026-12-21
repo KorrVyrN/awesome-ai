@@ -10,7 +10,7 @@
 | Не теряться в терминале | [Linux · EN + шпаргалка на русском](#linux) | Создашь папку и сможешь найти её из терминала |
 | Понять, как проверяют модели | [Машинное обучение · EN + пример на русском](#ml) | Разделишь примеры на обучение и проверку без кода |
 
-[Не про ИИ? Перейти к подборке для саморазвития ↓](#self-development)
+[20 учебных платформ по ИИ и данным ↓](#ai-learning-platforms) · [Не про ИИ? Перейти к подборке для саморазвития ↓](#self-development)
 
 [Фактические результаты упражнений Python и Linux](freshness.md#tested).
 
@@ -57,6 +57,88 @@ pwd
 **Что попробовать без кода:** представь 12 придуманных заявок: шесть про принтер, шесть про монитор. Разложи их в три стопки, по две заявки каждого типа в каждой. Сначала учишься на первых двух стопках и проверяешь себя на третьей. Теперь меняешь проверочную стопку. Повтори, пока каждая стопка не побывает проверочной.
 
 **Как проверить себя:** в одном раунде одна и та же заявка не может быть и в обучении, и в проверке. После трёх раундов сравни, сколько правильных ответов было в каждом. Это упражнение показывает идею перекрёстной проверки; код или настоящие рабочие заявки не нужны.
+
+
+**После этого: запусти первую модель локально.** В этом игрушечном примере по числу часов с момента поступления учебной заявки модель предсказывает «сегодня» или «позже». Это выдуманные данные, не правило для работы. Нужен Python и установленный [scikit-learn](https://scikit-learn.org/stable/install.html). Открой терминал в папке, где сохранишь файл `first_ml.py`, и вставь в файл:
+
+```python
+from sklearn.tree import DecisionTreeClassifier
+
+hours = [[1], [2], [3], [5], [6], [7]]
+labels = ["позже", "позже", "позже", "сегодня", "сегодня", "сегодня"]
+model = DecisionTreeClassifier(max_depth=1, random_state=0)
+model.fit(hours, labels)
+
+test_hours = [[0], [4], [8]]
+expected = ["позже", "позже", "сегодня"]
+answers = model.predict(test_hours).tolist()
+print(answers)
+print(f"Совпало: {sum(a == b for a, b in zip(answers, expected))}/{len(expected)}")
+```
+
+Запусти `python first_ml.py` (в Linux при необходимости `python3 first_ml.py`). `fit` учит модель на шести строках, `predict` проверяет её на трёх новых. Ожидается `['позже', 'позже', 'сегодня']` и `Совпало: 3/3`. Так вышло в реальном тесте на Debian 13, Python 3.12.16 и scikit-learn 1.8.0. Три удачных ответа на выдуманных числах не измеряют качество модели на реальных данных.
+
+<a id="ai-learning-platforms"></a>
+
+## Дополнительно: 20 платформ для обучения ИИ и данным
+
+Это не учебный план из двадцати пунктов. **Для первого занятия** выбери Kaggle Learn, если хочешь практиковать Python и данные, либо Google AI или OpenAI Academy, если хочешь научиться пользоваться ИИ без кода. Когда освоишь Python, попробуй Harvard CS50 AI или fast.ai. Облачные платформы бери только при конкретной задаче.
+
+Основные материалы преимущественно на английском. Отдельные сайты предлагают перевод, но доступность русского, лабораторий и сертификатов отличается. Бесплатный вводный урок не означает бесплатность всего курса, облачных ресурсов или экзамена.
+
+<details>
+<summary><strong>🤖 Курсы от разработчиков моделей и ИИ-инструментов · 6</strong></summary>
+
+| Платформа | Для чего открывать |
+| --- | --- |
+| [Anthropic](https://academy.claude.com/courses/claude-101) | Курсы по Claude и работе с ИИ |
+| [OpenAI Academy](https://academy.openai.com/) | Уроки по использованию ИИ и ChatGPT |
+| [Google AI](https://grow.google/ai/) | Практика ИИ для повседневных задач |
+| [Meta AI](https://dev.meta.ai/) | Документация семейства Llama; это не полный курс с нуля |
+| [NVIDIA](https://www.nvidia.com/en-us/training/) | Практические курсы по GPU, глубокому обучению и ИИ |
+| [Hugging Face](https://huggingface.co/learn) | Учебные курсы по моделям и библиотекам |
+
+</details>
+
+<details>
+<summary><strong>🧪 Университеты и практикумы · 6</strong></summary>
+
+| Платформа | Для чего открывать |
+| --- | --- |
+| [DeepLearning.AI](https://www.deeplearning.ai/courses) | Курсы от базовых понятий до практики с LLM |
+| [Stanford Online](https://online.stanford.edu/artificial-intelligence) | Университетские курсы по ИИ |
+| [MIT OpenCourseWare](https://ocw.mit.edu/) | Открытые материалы MIT; ищи Machine Learning или Artificial Intelligence |
+| [Harvard CS50 AI](https://cs50.harvard.edu/ai/) | Курс ИИ с проектами на Python; после базы программирования |
+| [fast.ai](https://course.fast.ai/) | Глубокое обучение через практические проекты |
+| [Kaggle Learn](https://www.kaggle.com/learn) | Короткие уроки по Python, pandas, SQL и ML |
+
+</details>
+
+<details>
+<summary><strong>☁️ Курсы облачных платформ · 4</strong></summary>
+
+| Платформа | Для чего открывать |
+| --- | --- |
+| [Google Cloud](https://www.skills.google/paths) | Маршруты по облаку, данным и генеративному ИИ |
+| [Microsoft Learn](https://learn.microsoft.com/en-us/training/browse/?terms=artificial%20intelligence) | Учебные модули по ИИ; облачные лаборатории проверяй отдельно |
+| [IBM SkillsBuild](https://skillsbuild.org/) | Вводные навыки ИИ и данных |
+| [AWS AI](https://aws.amazon.com/training/learn-about/ai/) | ИИ и ML в экосистеме AWS |
+
+</details>
+
+<details>
+<summary><strong>🗃️ Инженерия данных и базы · 4</strong></summary>
+
+| Платформа | Для чего открывать |
+| --- | --- |
+| [MongoDB AI Academy](https://learn.mongodb.com/) | Курсы по MongoDB и приложениям с ИИ |
+| [Databricks Academy](https://www.databricks.com/learn/training/home) | Платформа данных, аналитика и ML |
+| [Snowflake University](https://learn.snowflake.com/en/) | Обучение работе с платформой данных |
+| [Redis University](https://www.redis.io/learn/university) | Курсы по Redis и работе с данными |
+
+</details>
+
+Ссылки на платформы сверены 22.12.2026. Лаборатории, регистрацию и наличие мест не тестировал. Для поиска курса используй название темы, а не случайный сокращённый URL.
 
 <a id="self-development"></a>
 
