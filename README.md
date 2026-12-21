@@ -26,6 +26,8 @@
 
 Чат, поиск, картинки, видео, голос, код, модели на ПК и автоматизация. Если не знаешь, где начать, открой задачу и сравни бесплатные варианты.
 
+**[Что доступно в России →](guides/first-steps.md#ru)** · **[Что нажать для первой пробы →](guides/first-steps.md)**
+
 <table>
 <tr><td width="50%" valign="top"><a href="guides/prompt-library.md"><img src="assets/nav-prompt.svg" width="360" alt="Промпты"></a><br>Готовый текст в чат, без установки<br><a href="guides/prompt-library.md">Открыть: Промпты</a></td><td width="50%" valign="top"><a href="guides/ollama-models.md"><img src="assets/nav-models.svg" width="360" alt="Модели"></a><br>Выбор локальной модели и запуск<br><a href="guides/ollama-models.md">Открыть: Модели</a></td></tr>
 <tr><td width="50%" valign="top"><a href="guides/video-production.md"><img src="assets/nav-video.svg" width="360" alt="Видео"></a><br>Озвучка, субтитры и монтаж<br><a href="guides/video-production.md">Открыть: Видео</a></td><td width="50%" valign="top"><a href="guides/project-ideas.md"><img src="assets/nav-projects.svg" width="360" alt="Проекты"></a><br>Помощник, документы и автоматизация<br><a href="guides/project-ideas.md">Открыть: Проекты</a></td></tr>
