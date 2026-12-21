@@ -23,7 +23,39 @@ jobs:
         with:
           persist-credentials: false
       - name: Check links (read only)
+        id: lychee
         uses: lycheeverse/lychee-action@a8c4c7cb88f0c7386610c35eb25108e448569cb0 # v2.7.0
         with:
           args: --no-progress --timeout 15 --max-retries 1 --max-concurrency 8 './*.md' './guides/**/*.md' './.github/ISSUE_TEMPLATE/*.md'
-          fail: true
+          fail: false
+      - name: Fail on broken links, warn on HTTP 403 and 429
+        env:
+          CHECK_EXIT: ${{ steps.lychee.outputs.exit_code }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import re
+          from pathlib import Path
+
+          report = Path("lychee/out.md")
+          if not report.is_file():
+              raise SystemExit("Link checker did not create its report.")
+          errors = []
+          section = False
+          for line in report.read_text(encoding="utf-8").splitlines():
+              if line.startswith("## "):
+                  section = line.startswith("## Errors per input")
+              if section and line.lstrip().startswith(("* ", "- ")):
+                  errors.append(line.strip())
+          unknown, broken = [], []
+          for line in errors:
+              (unknown if re.match(r"^[*-] \[(?:403|429)\]", line) else broken).append(line)
+          if unknown:
+              print(f"::warning::{len(unknown)} link occurrences returned HTTP 403 or 429 and require manual verification.")
+          if broken:
+              print(f"::error::{len(broken)} link errors other than HTTP 403/429; see the report above.")
+              raise SystemExit(1)
+          status = os.environ.get("CHECK_EXIT") or os.environ.get("lychee_exit_code")
+          if status != "0" and not (status == "2" and unknown and not broken):
+              raise SystemExit(f"Unclassified checker status: {status!r}.")
+          PY
