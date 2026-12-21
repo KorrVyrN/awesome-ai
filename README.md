@@ -8,41 +8,38 @@
 
 **Справочник по ИИ на русском.** От первого запроса в чате до выбора модели, которую можно запустить на своём компьютере.
 
+**Проверка: 21.12.2026 · 0 подтверждённых битых из 83 сверенных основных адресов · 3 не подтвердились при проверке.** [Статусы инструментов](guides/freshness.md) · [Цены и лимиты](guides/pricing.md)
+
 <a id="start"></a>
 
-## Новый здесь? Начни с одного запроса
+## Начни с одного запроса
 
 **[▶ Сделать первый запрос за 5 минут](guides/quick-start.md)**
 
-Ничего устанавливать не нужно: скопируй готовый текст, вставь в поле сообщения в своём ИИ-чате и отправь. В практикуме показано, что копировать и как понять, что ответ получился.
+Ничего устанавливать не нужно: открываешь привычный ИИ-чат, вставляешь пример и сверяешь результат.
 
-Уже знаешь, как отправлять запросы? Перейди к нужной теме ниже. Если хочется сначала разобраться в терминах, открой [подробный гид с нуля](guides/beginner.md).
+## Карта выбора: три ситуации
 
-**[Хочу научиться сам →](guides/learning.md)** Python, терминал Linux и основы машинного обучения: по одному уроку и короткой практике на тему.
+<a href="guides/ai-services.md"><img src="assets/ai-chooser.svg" width="720" alt="Карта ИИ-инструментов по задачам"></a>
 
-## Выбери задачу
+| Если хочешь… | Куда идти |
+| --- | --- |
+| Написать текст, разобрать PDF или найти ИИ под свою задачу | [Подбор по задаче](guides/ai-services.md) |
+| Сделать короткий ролик с голосом и субтитрами | [Маршрут первого ролика](guides/video-production.md#one-reel) |
+| Запустить модель на своём ПК без оплаты за каждый запрос | [Выбор локальной модели](guides/ollama-models.md) |
 
-<a href="guides/ai-services.md"><img src="assets/ai-chooser.svg" width="720" alt="Какой ИИ выбрать: подбор по задаче, лимиты и цены"></a>
+[Подробный гид с нуля](guides/beginner.md) · [Доступность в России](guides/first-steps.md#ru) · [Если не установилось или не работает](guides/troubleshooting.md)
 
-**[🧭 Какой ИИ выбрать: сервисы, цены и бесплатные лимиты →](guides/ai-services.md)**
+<details>
+<summary>Другие разделы</summary>
 
-Чат, поиск, картинки, видео, голос, код, модели на ПК и автоматизация. Если не знаешь, где начать, открой задачу и сравни бесплатные варианты.
+[Промпты](guides/prompt-library.md) · [Промпт → результат](guides/prompt-examples.md) · [Справочник моделей Ollama](guides/ollama-library.md) · [Альтернативы Ollama](guides/ollama-alternatives.md) · [Идеи проектов](guides/project-ideas.md) · [Учебные маршруты и саморазвитие](guides/learning.md)
 
-**[Что доступно в России →](guides/first-steps.md#ru)** · **[Что нажать для первой пробы →](guides/first-steps.md)**
+</details>
 
-[Разобрать PDF](guides/first-steps.md#alice-pdf) · [Прочитать английский README](guides/first-steps.md#translate-page) · [Сделать картинку на своём ПК](guides/first-steps.md#comfy-first)
+## Что изменилось за декабрь
 
-<table>
-<tr><td width="50%" valign="top"><a href="guides/prompt-library.md"><img src="assets/nav-prompt.svg" width="360" alt="Промпты"></a><br>Готовый текст в чат, без установки<br><a href="guides/prompt-library.md">Открыть: Промпты</a></td><td width="50%" valign="top"><a href="guides/ollama-models.md"><img src="assets/nav-models.svg" width="360" alt="Модели"></a><br>Выбор локальной модели и запуск<br><a href="guides/ollama-models.md">Открыть: Модели</a></td></tr>
-<tr><td width="50%" valign="top"><a href="guides/video-production.md"><img src="assets/nav-video.svg" width="360" alt="Видео"></a><br>Озвучка, субтитры и монтаж<br><a href="guides/video-production.md">Открыть: Видео</a></td><td width="50%" valign="top"><a href="guides/project-ideas.md"><img src="assets/nav-projects.svg" width="360" alt="Проекты"></a><br>Помощник, документы и автоматизация<br><a href="guides/project-ideas.md">Открыть: Проекты</a></td></tr>
-</table>
-
-### Быстрые ссылки внутри разделов
-
-- **Промпты:** [99 шаблонов](guides/prompt-library.md) · [3 примера с ответами](guides/prompt-examples.md) · [5 рабочих шаблонов](guides/work-prompts.md).
-- **Модели:** [рейтинг для старта](guides/ollama-models.md#model-ranking) · [Qwen «без цензуры»: пример 235B](guides/qwen-community.md) · [Лёгкая официальная Qwen3](guides/qwen3-windows.md) · [286 карточек библиотеки Ollama](guides/ollama-library.md) · [Альтернативы Ollama: что бесплатно, а что платно](guides/ollama-alternatives.md).
-- **Видео:** [первый ролик на 30 секунд](guides/video-production.md) · [VoiceStudio для озвучки](guides/tool-catalog.md#p1).
-- **Проекты:** [идеи и первые тесты](guides/project-ideas.md) · [поиск по документам](guides/beginner.md#first-doc).
+Добавили пошаговый Ruflo, учебные маршруты и отдельную подборку для саморазвития. Вынесли цены и результаты проверки ссылок из длинных описаний. [Журнал изменений](CHANGELOG.md) · [Как внести вклад](CONTRIBUTING.md)
 
 <a id="index"></a>
 
