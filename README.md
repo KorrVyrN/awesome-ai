@@ -8,6 +8,8 @@
 
 **Справочник по ИИ на русском.** От первого запроса в чате до выбора модели, которую можно запустить на своём компьютере.
 
+[![Проверка ссылок](https://github.com/KorrVyrN/awesome-ai/actions/workflows/markdown-links.yml/badge.svg?branch=main)](https://github.com/KorrVyrN/awesome-ai/actions/workflows/markdown-links.yml)
+
 **Проверка: 21.12.2026 · 0 подтверждённых битых из 83 сверенных основных адресов · 3 не подтвердились при проверке.** [Статусы инструментов](guides/freshness.md) · [Цены и лимиты](guides/pricing.md)
 
 <a id="start"></a>
@@ -30,14 +32,18 @@
 
 [Подробный гид с нуля](guides/beginner.md) · [Доступность в России](guides/first-steps.md#ru) · [Если не установилось или не работает](guides/troubleshooting.md)
 
-<details>
-<summary>Другие разделы</summary>
+### Другие разделы
 
-[Промпты](guides/prompt-library.md) · [Промпт → результат](guides/prompt-examples.md) · [Справочник моделей Ollama](guides/ollama-library.md) · [Альтернативы Ollama](guides/ollama-alternatives.md) · [Идеи проектов](guides/project-ideas.md) · [Учебные маршруты и саморазвитие](guides/learning.md)
+- [Промпты](guides/prompt-library.md): шаблоны для повседневных задач.
+- [Промпт → результат](guides/prompt-examples.md): готовые примеры и как проверить ответ.
+- [Справочник Ollama](guides/ollama-library.md): модели по семействам и назначению.
+- [Альтернативы Ollama](guides/ollama-alternatives.md): другие программы для локального запуска.
+- [Идеи проектов](guides/project-ideas.md): что собрать после первой пробы.
+- [Учебные маршруты](guides/learning.md): Python, Linux, ML и платформы для обучения.
 
-</details>
+[Индекс всех гайдов](guides/README.md)
 
-## Что изменилось за декабрь
+## Недавние изменения
 
 Добавили пошаговый Ruflo, 20 учебных платформ и проверяемую практику по ML. Вынесли цены и результаты проверки ссылок из длинных описаний. [Журнал изменений](CHANGELOG.md) · [Как внести вклад](CONTRIBUTING.md)
 
