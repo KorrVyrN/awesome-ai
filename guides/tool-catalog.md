@@ -147,7 +147,9 @@ Python, PyTorch, CPU. Для первой загрузки весов нужен
 ★★★　[Сборки](https://ffmpeg.org/download.html) · [![Изменения](https://img.shields.io/github/last-commit/FFmpeg/FFmpeg?label=%D0%BA%D0%BE%D0%B4&color=0F766E&style=flat-square)](https://github.com/FFmpeg/FFmpeg/commits) · [Релизы](https://github.com/FFmpeg/FFmpeg/releases)
 
 <details>
-<summary>Установка и проверка · ⬜ Ещё не запускали</summary>
+<summary>Установка и проверка · ✅ Первый результат на Linux</summary>
+
+**Реальный тест:** FFmpeg 7.1.6 на Debian 13 (x86-64). Из 12-секундного MP4 получился читаемый файл ровно на 10 секунд (H.264 + AAC); исходник не изменился. Установку на Windows и команду извлечения WAV в этой пробе не проверяли. [Протокол и версии](freshness.md#tested) · [Повторить обрезку](video-production.md#one-cut).
 
 **Что понадобится**  
 Windows, macOS или Linux. Базовые операции работают на CPU.
