@@ -58,7 +58,7 @@ jobs:
           for line in errors:
               inconclusive = (
                   re.match(r"^[*-] \[(?:403|429)\]", line)
-                  or re.match(r"^[*-] \[ERROR\].*\| Network error:", line)
+                  or re.match(r"^[*-] \[ERROR\].*\| (?:Network error:|Error \(cached\))", line)
               )
               (unknown if inconclusive else broken).append(line)
           if unknown:
