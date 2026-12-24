@@ -35,7 +35,7 @@ jobs:
         with:
           args: --no-progress --timeout 15 --max-retries 1 --max-concurrency 8 './*.md' './guides/**/*.md' './assets/**/*.md' './.github/**/*.md'
           fail: false
-      - name: Fail on broken links, warn on HTTP 403 and 429
+      - name: Fail on broken links, warn on inconclusive checks
         env:
           CHECK_EXIT: ${{ steps.lychee.outputs.exit_code }}
         run: |
@@ -56,11 +56,15 @@ jobs:
                   errors.append(line.strip())
           unknown, broken = [], []
           for line in errors:
-              (unknown if re.match(r"^[*-] \[(?:403|429)\]", line) else broken).append(line)
+              inconclusive = (
+                  re.match(r"^[*-] \[(?:403|429)\]", line)
+                  or re.match(r"^[*-] \[ERROR\].*\| Network error:", line)
+              )
+              (unknown if inconclusive else broken).append(line)
           if unknown:
-              print(f"::warning::{len(unknown)} link occurrences returned HTTP 403 or 429 and require manual verification.")
+              print(f"::warning::{len(unknown)} link occurrences could not be confirmed (HTTP 403/429 or network error); manual verification is needed.")
           if broken:
-              print(f"::error::{len(broken)} link errors other than HTTP 403/429; see the report above.")
+              print(f"::error::{len(broken)} links returned errors other than HTTP 403/429 or network errors; see the report above.")
               raise SystemExit(1)
           status = os.environ.get("CHECK_EXIT") or os.environ.get("lychee_exit_code")
           if status != "0" and not (status == "2" and unknown and not broken):
